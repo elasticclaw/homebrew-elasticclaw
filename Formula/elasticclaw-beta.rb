@@ -1,28 +1,28 @@
 class ElasticclawBeta < Formula
   desc "Provision and manage AI agent claws from the command line"
   homepage "https://github.com/elasticclaw/elasticclaw"
-  version "2026.11.24-beta.2"
+  version "2026.12.1-beta.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/elasticclaw/elasticclaw/releases/download/#{version}/elasticclaw-darwin-arm64"
-      sha256 "f2dfb91d17b9b0dce0143cefed1902ae048ddf214fd0f2f5d614d88b3d11d1f1"
+      sha256 "19e764d17fbaf923cf0a99c967391957b18b2adbe5cf790c81ad6f6aee4747d8"
     end
     on_intel do
       url "https://github.com/elasticclaw/elasticclaw/releases/download/#{version}/elasticclaw-darwin-amd64"
-      sha256 "8e18ecba85ea82cad996bbedc91ffdb73198576f5f21a9e9cd21a1ee1cd3170e"
+      sha256 "5de73a7952980c08460502e0fb14a6729517321b76bad470e1a290bebf9ab526"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/elasticclaw/elasticclaw/releases/download/#{version}/elasticclaw-linux-arm64"
-      sha256 "5b538acf2b47ac31dfa53764807d0c00471054312f0e205416237673e477f2f8"
+      sha256 "c1c3908ffb02b0d2e2d890e24f362ebe7cfbf280d790988d9d38ca9e62bbcc47"
     end
     on_intel do
       url "https://github.com/elasticclaw/elasticclaw/releases/download/#{version}/elasticclaw-linux-amd64"
-      sha256 "524b93e2447814508f39d1e7063e7f6f7a56325e490358e8240f470d16d0d457"
+      sha256 "7f006983d833da5ab9d1adc76edc5e282b1b5d83e0cb67aed1eb0b039f17f675"
     end
   end
 
